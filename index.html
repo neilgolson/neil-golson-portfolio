@@ -80,9 +80,9 @@ body{font-family:var(--sans);font-weight:400;background:var(--paper);color:var(-
 
 /* ── HERO ── */
 .hero-wrap{max-width:1100px;margin:0 auto;border-bottom:0.5px solid var(--border);}
-.hero{display:grid;grid-template-columns:1fr 312px;gap:0;}
-.hero-content{padding:2rem 2.5rem 1.75rem 4rem;border-right:0.5px solid var(--border);display:flex;flex-direction:column;}
-.headline{font-family:var(--serif);font-size:clamp(34px,4vw,54px);font-weight:700;line-height:1.1;letter-spacing:-0.025em;max-width:none;margin-bottom:1.25rem;}
+.hero{display:grid;grid-template-columns:1fr 276px;gap:0;}
+.hero-content{padding:1.6rem 2.25rem 1.4rem 4rem;border-right:0.5px solid var(--border);display:flex;flex-direction:column;}
+.headline{font-family:var(--serif);font-size:clamp(32px,3.15vw,46px);font-weight:700;line-height:1.08;letter-spacing:-0.025em;max-width:none;margin-bottom:1rem;}
 .headline em{font-style:italic;color:var(--accent);}
 .hero-content .hero-p{max-width:none;}
 .hero-p{font-size:17px;line-height:1.85;color:var(--ink);margin-bottom:1.4rem;max-width:640px;}
@@ -216,7 +216,7 @@ footer{padding:1.5rem 4rem;border-top:0.5px solid var(--border);display:flex;jus
 .footer-copy{font-size:12px;color:var(--light);}
 
 /* ── REEL PANEL (right column of hero) ── */
-.reel-panel{display:flex;flex-direction:column;background:var(--warm-white);padding:1rem 1.1rem 1rem 1.6rem;gap:0.35rem;}
+.reel-panel{display:flex;flex-direction:column;background:var(--warm-white);padding:0.75rem 0.85rem 0.7rem 1rem;gap:0.2rem;}
 .reel-panel-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--light);padding-bottom:0.275rem;border-bottom:0.5px solid var(--border);margin-bottom:0.075rem;display:flex;justify-content:space-between;align-items:baseline;}
 .reel-panel-label span:last-child{color:var(--accent);font-weight:500;}
 .reel-tile{position:relative;display:block;width:100%;background:var(--paper);border:0.5px solid var(--border);border-radius:3px;overflow:hidden;cursor:pointer;transition:transform 0.18s, border-color 0.18s, box-shadow 0.18s;text-align:left;padding:6px 12px;font:inherit;color:inherit;}
@@ -227,17 +227,22 @@ footer{padding:1.5rem 4rem;border-top:0.5px solid var(--border);display:flex;jus
 .reel-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:filter 0.2s;}
 .reel-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,0.45) 100%);pointer-events:none;}
 .reel-runtime-badge{position:absolute;bottom:6px;right:8px;background:rgba(10,9,8,0.85);color:var(--warm-white);font-size:9.5px;letter-spacing:0.08em;font-weight:500;padding:2px 6px;border-radius:2px;z-index:2;}
-.reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,0.94);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform 0.18s;box-shadow:0 2px 8px rgba(0,0,0,0.25);}
-.reel-play svg{width:16px;height:16px;fill:var(--ink);margin-left:2px;}
+.reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.94);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform 0.18s;box-shadow:0 2px 8px rgba(0,0,0,0.25);}
+.reel-play svg{width:13px;height:13px;fill:var(--ink);margin-left:2px;}
 .reel-meta{padding:0;}
 .reel-co{font-size:0.6rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);margin-top:6px;margin-bottom:2px;}
-.reel-title{font-family:var(--serif);font-size:0.924rem;font-weight:600;letter-spacing:-0.005em;line-height:1.3;color:#1a1a1a;margin-top:2px;}
+.reel-title{display:block;font-family:var(--serif);font-size:0.9rem;font-weight:600;letter-spacing:-0.005em;line-height:1.25;color:#1a1a1a;margin-top:2px;}
 .reel-award{font-size:0.6rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--mid);margin-top:3px;}
 .cap-tile{display:flex;flex-direction:column;min-width:0;}
-.cap-tile .reel-tile{padding:6px 12px 0;}
-.cap-link{display:block;text-decoration:none;color:inherit;padding:0.3rem 12px 0.5rem;}
+.cap-tile .reel-tile{padding:4px 8px 0;}
+.cap-link{display:block;text-decoration:none;color:inherit;padding:0.22rem 8px 0.35rem;}
 .cap-link:hover .reel-title{color:var(--accent);}
-.reel-sub{font-size:12px;line-height:1.45;color:var(--mid);margin-top:0.28rem;}
+.reel-sub{display:block;font-size:11.5px;line-height:1.4;color:var(--mid);margin-top:0.2rem;}
+a.cap-still{text-decoration:none;color:inherit;}
+a.cap-still .reel-thumb{width:auto;margin:4px 8px 0;}
+a.cap-still .cap-link{display:block;}
+a.cap-still:hover .reel-thumb img{filter:brightness(1.05);}
+a.cap-still:hover .reel-title{color:var(--accent);}
 
 /* ── LIGHTBOX ── */
 .lb-overlay{position:fixed;inset:0;background:rgba(8,7,6,0.94);z-index:1000;display:none;align-items:center;justify-content:center;padding:2rem;opacity:0;transition:opacity 0.2s;}
@@ -414,11 +419,21 @@ footer{padding:1.5rem 4rem;border-top:0.5px solid var(--border);display:flex;jus
         </a>
       </div>
 
+      <a class="cap-tile cap-still" href="/work/nar-nxt/">
+        <span class="reel-thumb">
+          <img src="/assets/web/poster-nar-nxt-reba-general-session.jpg" alt="Reba McEntire at the NAR NXT General Session">
+        </span>
+        <span class="cap-link">
+          <span class="reel-title">NAR NXT: Activating an industry</span>
+          <span class="reel-sub">Putting the brand in front of the agents and brokers who buy.</span>
+        </span>
+      </a>
+
       <div class="cap-tile">
         <button class="reel-tile" type="button"
                 data-type="mp4"
                 data-src="/assets/web/realtor-slash-sell.mp4"
-                data-title="AI Creative: Speed and scale, unlocked">
+                data-title="AI Creative: Speed and scale">
           <div class="reel-thumb">
             <img src="/assets/web/poster-slash-sell.jpg" alt="Realtor.com AI Creative: Seller / Slash Sell">
             <div class="reel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -426,7 +441,7 @@ footer{padding:1.5rem 4rem;border-top:0.5px solid var(--border);display:flex;jus
           </div>
         </button>
         <a class="cap-link" href="/work/realtor/#ai-creative">
-          <div class="reel-title">AI Creative: Speed and scale, unlocked</div>
+          <div class="reel-title">AI Creative: Speed and scale</div>
           <p class="reel-sub">2026 ARF David Ogilvy Awards · Silver + Bronze</p>
         </a>
       </div>
