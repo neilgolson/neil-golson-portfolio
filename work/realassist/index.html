@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://neilgolson.com/work/realassist/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Neil Golson">
+<meta property="og:title" content="Every agent gets an agent | Neil Golson">
+<meta property="og:description" content="I commercialized RealAssist, Realtor.com's AI for agents. I owned the positioning, the website, the campaign and the video.">
+<meta property="og:url" content="https://neilgolson.com/work/realassist/">
+<meta property="og:image" content="https://neilgolson.com/assets/og-neil-golson-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Every agent gets an agent | Neil Golson">
+<meta name="twitter:description" content="I commercialized RealAssist, Realtor.com's AI for agents. I owned the positioning, the website, the campaign and the video.">
+<meta name="twitter:image" content="https://neilgolson.com/assets/og-neil-golson-card.jpg">
+<title>Every agent gets an agent — Neil Golson</title>
+<meta name="description" content="I commercialized RealAssist, Realtor.com's AI for agents. I owned the positioning, the website, the campaign and the video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --ink:#1a1814;
+  --paper:#f5f2ec;
+  --warm-white:#faf8f4;
+  --mid:#6b6560;
+  --light:#9b9590;
+  --accent:#c2410c;
+  --border:rgba(26,24,20,0.12);
+  --border-strong:rgba(26,24,20,0.25);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+}
+
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:400;background:var(--paper);color:var(--ink);line-height:1.65;font-size:16px;}
+
+/* ── NAV ── */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 4rem;border-bottom:0.5px solid var(--border);position:sticky;top:0;background:var(--paper);z-index:100;}
+.nav-left{display:flex;align-items:center;gap:2rem;}
+.back-link{font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--mid);text-decoration:none;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s;}
+.back-link:hover{color:var(--ink)}
+.logo{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-0.01em;color:var(--ink);text-decoration:none;}
+.nav-links{display:flex;gap:2.5rem;list-style:none;}
+.nav-links a{font-size:12px;font-weight:500;color:var(--mid);text-decoration:none;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.15s;}
+.nav-links a:hover{color:var(--ink)}
+
+/* ── CASE STUDY HERO ── */
+.cs-hero{max-width:1100px;margin:0 auto;padding:1.5rem 4rem 2rem;}
+.cs-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem;display:flex;align-items:center;gap:1rem;}
+.cs-eyebrow-tag{color:var(--light);font-weight:400;}
+.cs-title{font-family:var(--serif);font-size:clamp(32px,4vw,52px);font-weight:700;line-height:1.1;letter-spacing:-0.025em;max-width:760px;margin-bottom:1.75rem;}
+.cs-context{font-size:17px;line-height:1.85;color:var(--mid);max-width:760px;margin-bottom:1.5rem;}
+.metrics-bar{display:flex;gap:0;border:0.5px solid var(--border);border-radius:3px;overflow:hidden;}
+.mb-item{flex:1;padding:1.25rem 1.5rem;border-right:0.5px solid var(--border);}
+.mb-item:last-child{border-right:none}
+.mb-val{font-family:var(--serif);font-size:28px;font-weight:700;line-height:1;margin-bottom:0.35rem;}
+.mb-label{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--mid);}
+
+/* ── CASE STUDY BODY ── */
+.cs-body{max-width:1100px;margin:0 auto;}
+.cs-section{padding:4rem 4rem;border-bottom:0.5px solid var(--border);}
+.cs-section-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;}
+.cs-h2{font-family:var(--serif);font-size:28px;font-weight:700;letter-spacing:-0.015em;line-height:1.2;margin-bottom:1.25rem;max-width:680px;}
+.cs-p{font-size:15px;line-height:1.9;color:var(--mid);max-width:680px;margin-bottom:1.25rem;}
+.cs-p:last-child{margin-bottom:0}
+.cs-p a{color:var(--accent);text-decoration:none;border-bottom:0.5px solid var(--accent);}
+.cs-p a:hover{opacity:0.65;}
+
+/* two-col layout */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+.two-col-wide{display:grid;grid-template-columns:3fr 2fr;gap:4rem;align-items:start;}
+
+/* video embed */
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:3px;background:#1a1814;margin:2rem 0;}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none;}
+.video-label{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--light);margin-top:-1rem;margin-bottom:2rem;}
+
+/* press cards */
+.press-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--border);border:0.5px solid var(--border);border-radius:3px;overflow:hidden;margin-top:2rem;}
+.press-card{background:var(--paper);padding:1.5rem;text-decoration:none;display:flex;flex-direction:column;gap:0.5rem;transition:background 0.15s;}
+.press-card:hover{background:#edeae2}
+.press-card-outlet{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--mid);}
+.press-card-hed{font-family:var(--serif);font-size:15px;font-weight:500;line-height:1.45;color:var(--ink);flex:1;}
+.press-card-arrow{font-size:16px;color:var(--accent);margin-top:0.5rem;}
+
+/* pull quote */
+.pull-quote{border-left:2px solid var(--accent);padding:0.5rem 0 0.5rem 2rem;margin:2rem 0;}
+.pull-quote p{font-family:var(--serif);font-size:22px;font-weight:500;line-height:1.5;color:var(--ink);}
+
+/* stat callout */
+.stat-row{display:flex;gap:3rem;flex-wrap:wrap;margin:2rem 0;padding:2rem 0;border-top:0.5px solid var(--border);border-bottom:0.5px solid var(--border);}
+.stat-item{display:flex;flex-direction:column;gap:4px;}
+@media(min-width:1280px){
+  .stat-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:2.5rem;row-gap:2rem;}
+}
+.stat-val{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1;}
+.stat-label{font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--mid);}
+
+/* TL;DR */
+.cs-tldr{display:grid;grid-template-columns:1fr 1fr 1fr;border:0.5px solid var(--border);margin:0 4rem;}
+.cs-tldr-item{padding:1.25rem 4rem;}
+.cs-tldr-item:nth-child(2){padding-left:2rem;padding-right:2rem;border-left:0.5px solid var(--border);border-right:0.5px solid var(--border);}
+.cs-tldr-label{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:0.35rem;}
+.cs-tldr-val{font-size:13px;line-height:1.7;color:var(--ink);font-weight:500;}
+
+/* ── CASE NAV ── */
+.cs-nav{max-width:1100px;margin:0 auto;padding:3rem 4rem;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid var(--border);}
+.cs-nav-link{font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--mid);text-decoration:none;display:flex;align-items:center;gap:0.5rem;transition:color 0.15s;}
+.cs-nav-link:hover{color:var(--ink)}
+
+/* ── FOOTER ── */
+footer{padding:1.5rem 4rem;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;}
+.footer-name{font-family:var(--serif);font-size:14px;font-weight:500;}
+.footer-copy{font-size:12px;color:var(--light);}
+
+/* ── PER-SECTION GRID (text + section-specific rail) ── */
+.cs-section{display:grid;grid-template-columns:1fr 280px;gap:2.5rem;padding:3.5rem 4rem;border-bottom:0.5px solid var(--border);align-items:start;}
+.cs-section:last-of-type{border-bottom:none;}
+.cs-text{min-width:0;}
+.cs-rail{display:flex;flex-direction:column;gap:0.55rem;background:var(--warm-white);padding:1rem 1.1rem 1rem 1.6rem;border:0.5px solid var(--border);border-radius:3px;align-self:start;}
+
+/* ── REEL PANEL inside case rail ── */
+.reel-panel-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--light);padding-bottom:0.55rem;border-bottom:0.5px solid var(--border);margin-bottom:0.15rem;display:flex;justify-content:space-between;align-items:baseline;}
+.reel-panel-label span:last-child{color:var(--accent);font-weight:500;}
+.reel-tile{position:relative;display:block;width:100%;background:var(--paper);border:0.5px solid var(--border);border-radius:3px;overflow:hidden;cursor:pointer;transition:transform 0.18s, border-color 0.18s, box-shadow 0.18s;text-align:left;padding:0;font:inherit;color:inherit;}
+.reel-tile:hover{transform:translateY(-1px);border-color:var(--border-strong);box-shadow:0 4px 14px rgba(26,24,20,0.08);}
+.reel-tile:hover .reel-thumb img{filter:brightness(1.05);}
+.reel-tile:hover .reel-play{transform:translate(-50%,-50%) scale(1.08);}
+.reel-thumb{position:relative;aspect-ratio:16/9;background:#0a0908;overflow:hidden;width:90%;margin:0.4rem auto 0;border-radius:2px;}
+.reel-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:filter 0.2s;}
+.reel-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,0.45) 100%);pointer-events:none;}
+.reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.94);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform 0.18s;box-shadow:0 2px 8px rgba(0,0,0,0.25);}
+.reel-play svg{width:14px;height:14px;fill:var(--ink);margin-left:2px;}
+.reel-meta{padding:0.4rem 0.7rem 0.55rem;}
+.reel-co{font-size:9.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.2rem;}
+.reel-title{font-family:var(--serif);font-size:13.5px;font-weight:600;letter-spacing:-0.005em;line-height:1.3;color:var(--ink);}
+
+/* ── PRESS LIST (denser than press-cards) ── */
+.press-list-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--light);margin-top:1.1rem;padding-bottom:0.55rem;border-bottom:0.5px solid var(--border);}
+.press-link{display:block;padding:0.65rem 0;border-bottom:0.5px solid var(--border);text-decoration:none;color:inherit;transition:opacity 0.15s;}
+.press-link:last-child{border-bottom:none;}
+.press-link:hover{opacity:0.7;}
+.press-outlet{font-size:9.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--mid);margin-bottom:2px;}
+.press-hed{font-family:var(--serif);font-size:13px;line-height:1.35;color:var(--ink);font-weight:500;}
+
+/* ── LIGHTBOX ── */
+.lb-overlay{position:fixed;inset:0;background:rgba(8,7,6,0.94);z-index:1000;display:none;align-items:center;justify-content:center;padding:2rem;opacity:0;transition:opacity 0.2s;}
+.lb-overlay.active{display:flex;opacity:1;}
+.lb-stage{position:relative;width:100%;max-width:1100px;aspect-ratio:16/9;background:#000;}
+.lb-stage video, .lb-stage iframe{width:100%;height:100%;display:block;border:none;}
+.lb-close{position:absolute;top:-2.5rem;right:0;background:transparent;border:none;color:var(--warm-white);font-size:11px;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;padding:0.4rem 0.6rem;font-weight:500;}
+.lb-close:hover{color:#f0a878;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .cs-section{grid-template-columns:1fr;gap:1.5rem;}
+}
+@media(max-width:768px){
+  .nav{padding:1.25rem 1.5rem}
+  .nav-links{display:none;}
+  .cs-hero,.cs-nav,.cs-section{padding-left:1.5rem;padding-right:1.5rem}
+  .cs-tldr{grid-template-columns:1fr;margin:0;}
+  .cs-tldr-item,.cs-tldr-item:nth-child(2){padding:1rem 1.5rem;border-left:none;border-right:none;border-top:0.5px solid var(--border);}
+  .cs-tldr-item:first-child{border-top:none;}
+  .two-col,.two-col-wide{grid-template-columns:1fr}
+  .metrics-bar{flex-wrap:wrap}
+  .mb-item{flex:none;width:50%;border-bottom:0.5px solid var(--border);}
+  footer{padding-left:1.5rem;padding-right:1.5rem}
+  .stat-row{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1rem;}
+}
+
+/* ── FULL-WIDTH TEXT: match the stats and summary boxes ── */
+.cs-section:not(:has(.cs-rail)){grid-template-columns:1fr;}
+.cs-text .cs-p,.cs-text .cs-h2{max-width:none;}
+.cs-hero .cs-context{max-width:none;}
+.cs-hero .cs-title{max-width:920px;}
+
+/* lead film: same lazy poster treatment as the rail, full width */
+.feature-film.reel-tile{padding:0;border:none;background:#0a0908;border-radius:3px;margin:0 0 0.75rem;}
+.feature-film .reel-thumb{width:100%;margin:0;border-radius:0;}
+.feature-film .reel-play{width:64px;height:64px;}
+.feature-film .reel-play svg{width:22px;height:22px;}
+.feature-cap{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--light);margin-bottom:1.5rem;}
+.mb-val.word{font-size:22px;line-height:1.15;}
+</style>
+<script data-goatcounter="https://neilgolson.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-left">
+    <a href="/#work" class="back-link">← All work</a>
+    <a href="/" class="logo">Neil Golson</a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="/#work">Work</a></li>
+    <li><a href="/#speaking">Speaking</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="cs-hero">
+  <div class="cs-eyebrow">Realtor.com+ <span class="cs-eyebrow-tag">· B2B Growth · Product Commercialization · Agentic AI · 2024–2026</span></div>
+  <h1 class="cs-title">Every agent gets an agent.</h1>
+  <p class="cs-context">On October 6, 2026, Realtor.com launched RealAssist in Realtor.com+. I commercialized it. I owned the positioning, the website, the campaign and the video. Product and engineering built the product. My job was to put it in front of the agents and brokers who pay.</p>
+  <button class="reel-tile feature-film" type="button"
+          data-type="youtube"
+          data-src="https://www.youtube.com/embed/yi-tCDBIWBk?autoplay=1&amp;rel=0"
+          data-title="Realtor.com+ RealAssist AI, launch film">
+    <div class="reel-thumb">
+      <img src="https://img.youtube.com/vi/yi-tCDBIWBk/maxresdefault.jpg" alt="Realtor.com+ RealAssist AI launch film" loading="lazy">
+      <div class="reel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+    </div>
+  </button>
+  <div class="feature-cap">RealAssist · Launch film · October 2026</div>
+  <div class="metrics-bar">
+    <div class="mb-item">
+      <div class="mb-val word">Positioning</div>
+      <div class="mb-label">What I owned</div>
+    </div>
+    <div class="mb-item">
+      <div class="mb-val word">Website</div>
+      <div class="mb-label">What I owned</div>
+    </div>
+    <div class="mb-item">
+      <div class="mb-val word">Campaign</div>
+      <div class="mb-label">What I owned</div>
+    </div>
+    <div class="mb-item">
+      <div class="mb-val word">Video</div>
+      <div class="mb-label">What I owned</div>
+    </div>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="cs-body">
+
+  <div class="cs-tldr">
+    <div class="cs-tldr-item">
+      <div class="cs-tldr-label">Role</div>
+      <div class="cs-tldr-val">VP, Brand &amp; Creative ·<br>Realtor.com ·<br>2024–2026</div>
+    </div>
+    <div class="cs-tldr-item">
+      <div class="cs-tldr-label">Commercialized</div>
+      <div class="cs-tldr-val">Positioning ·<br>Website ·<br>Campaign and video ·<br>Go-to-market ·<br>Sales enablement</div>
+    </div>
+    <div class="cs-tldr-item">
+      <div class="cs-tldr-label">Who it had to land with</div>
+      <div class="cs-tldr-val">Agents and brokers ·<br>A two-sided marketplace ·<br>October 6, 2026 launch</div>
+    </div>
+  </div>
+
+  <section class="cs-section" id="workspace">
+    <div class="cs-text">
+      <div class="cs-section-label">The marketplace</div>
+      <h2 class="cs-h2">A search portal has to work for the people who pay</h2>
+      <p class="cs-p">Realtor.com was a consumer search portal. People came to look at homes. The business is a two-sided marketplace, so the work also had to land with the agents, brokers, and MLS partners who are the clients of the platform.</p>
+      <p class="cs-p">Realtor.com+ is that turn. The company debuted it in January 2026. The October announcement described it as the first collaborative home search experience built with MLSs. The aim was to stay useful past the click: deeper into the journey, closer to the decision, for the buyer and for the agent sitting with them.</p>
+      <p class="cs-p">A shared search sounds like a consumer feature. The commercial bet is the other side of the marketplace. Shared shortlists, shared context, a decision made in the same place. An agent gets a workspace that makes them look good to their client. A brokerage gets a reason to stay. An MLS partner gets engagement data from the collaboration. Realtor.com is in the work, not only the visit.</p>
+      <p class="cs-p">The consumer brand, Expert Edge, is what makes one story credible to a first-time buyer and a top agent at the same time. That brand work is <a href="/work/realtor/">the other case study</a>. This page is the commercialization.</p>
+    </div>
+    <aside class="cs-rail">
+      <button class="reel-tile" type="button"
+              data-type="youtube"
+              data-src="https://www.youtube.com/embed/jgywhxfOOvw?autoplay=1&amp;rel=0"
+              data-title="Realtor.com+ product launch">
+        <div class="reel-thumb">
+          <img src="https://img.youtube.com/vi/jgywhxfOOvw/maxresdefault.jpg" alt="Realtor.com+ product launch" loading="lazy">
+          <div class="reel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="reel-meta">
+          <div class="reel-co">Realtor.com+ · Launch film</div>
+          <div class="reel-title">Collaborative home search experience</div>
+        </div>
+      </button>
+      <button class="reel-tile" type="button"
+              data-type="youtube"
+              data-src="https://www.youtube.com/embed/rk30EJMEShM?autoplay=1&amp;rel=0"
+              data-title="Realtor.com+ product launch demo">
+        <div class="reel-thumb">
+          <img src="/assets/web/RDCplus.png" alt="Realtor.com+ product launch demo" loading="lazy">
+          <div class="reel-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+        <div class="reel-meta">
+          <div class="reel-co">Realtor.com+ · Product demo</div>
+          <div class="reel-title">Collaborative search in action</div>
+        </div>
+      </button>
+      <div class="press-list-label">Press</div>
+      <a class="press-link" href="https://www.prnewswire.com/news-releases/realtorcom-unveils-realtorcom-a-first-of-its-kind-collaborative-home-search-experience-302666863.html" target="_blank">
+        <div class="press-outlet">PR Newswire</div>
+        <div class="press-hed">Realtor.com unveils a first-of-its-kind collaborative home search experience</div>
+      </a>
+    </aside>
+  </section>
+
+  <section class="cs-section" id="workflows">
+    <div class="cs-text">
+      <div class="cs-section-label">The workspace</div>
+      <h2 class="cs-h2">Co-search, signals, and the next conversation</h2>
+      <p class="cs-p">The public product is one shared workspace for an agent and their clients. Co-search is the center of it. An agent adds a client and a co-buyer and gets a tailored search built on professional MLS fields, in one guided flow. Notes live on the listing, shared with the group, from the first look through the tour. One branded link, or a QR code, invites a whole group of buyers. An agent working more than one market sees every MLS they belong to in one place.</p>
+      <p class="cs-p">Buyer behavior shows up as signals. The agent can see searches, saves, and shares. Notifications fire when something changes, so the agent and the client stay in sync without another lost thread. One digest pulls priority notifications, messages, and search changes across clients, so the next conversation is already in front of them.</p>
+      <p class="cs-p">That is the agent workflow, and it is how a deal with more than one person actually runs: a co-buyer on the search, a group invited by one link, notes the group can see. RealAssist sits on that activity. It reads the signals, drafts the follow-up, and tightens the search. It waits for approval before anything goes to the client. The product site puts the position in one line: working for the agent, not instead of the agent.</p>
+    </div>
+    <aside class="cs-rail">
+      <div class="press-list-label">Public product</div>
+      <a class="press-link" href="https://www.realtor.com/plus-learn/" target="_blank">
+        <div class="press-outlet">Realtor.com+</div>
+        <div class="press-hed">Connect, collaborate, close: the public workspace</div>
+      </a>
+      <a class="press-link" href="https://www.realtor.com/plus-learn/product-updates/fall2026/" target="_blank">
+        <div class="press-outlet">Fall release 2026</div>
+        <div class="press-hed">Every agent gets an agent</div>
+      </a>
+    </aside>
+  </section>
+
+  <section class="cs-section" id="launch">
+    <div class="cs-text">
+      <div class="cs-section-label">The launch</div>
+      <h2 class="cs-h2">October 2026</h2>
+      <p class="cs-p">I owned the positioning, the website, the campaign and the video.</p>
+      <p class="cs-p">The line we took to market is the one on the product site: every agent gets an agent. RealAssist is that agent. The position is an assistant that keeps the human agent in charge. The website is the public Realtor.com+ product site, including the Fall 2026 update. The campaign is that line, that page, and the launch film at the top of this page, pointed at agents and brokers.</p>
+      <p class="cs-p">Realtor.com announced three capabilities on October 6, 2026. Client and search setup: a guided flow for the client and the co-buyer, their preferences and notes, and a search tailored from professional MLS fields. A daily digest: chats, searches, notifications, and price changes in one summary, with a suggested next step. And actions the agent approves: RealAssist can refine the search on MLS fields, or draft a message in the agent's own tone. The agent reviews it. Nothing is sent until they approve it.</p>
+      <p class="cs-p">The same release put Realtors Property Resource in the workspace, added the public invite link, and added listing notes. MLS subscribers see RPR's market trend charts in search. A REALTOR with full RPR access can share the complete report from there.</p>
+      <p class="cs-p">The consumer film, Ask it like you'd ask a person, came out of the AI production system on <a href="/work/realtor/#ai-creative">the brand case study</a>. That is AI in the work itself. We use it to make the creative. The launch film on this page is the agent film. Product and engineering built the product. I launched it.</p>
+      <p class="cs-p">With the announcement, Realtor.com reported that the platform was live in 21 markets, with four more markets launching soon, serving more than 192,000 agents, more than 10% of the U.S. agent market, and spanning nearly 252,000 listings. Those are the company's figures for the platform. Adoption was the goal of the go-to-market.</p>
+    </div>
+    <aside class="cs-rail">
+      <div class="press-list-label">Press</div>
+      <a class="press-link" href="https://mediaroom.realtor.com/2026-10-06-Realtor-com-R-TM-Unveils-RealAssist-TM-AI-for-Agents-to-Power-a-More-Intelligent-Workspace" target="_blank">
+        <div class="press-outlet">Realtor.com mediaroom · Oct 6, 2026</div>
+        <div class="press-hed">RealAssist AI for agents, to power a more intelligent workspace</div>
+      </a>
+      <a class="press-link" href="https://www.realtor.com/plus-learn/product-updates/fall2026/" target="_blank">
+        <div class="press-outlet">Launch website</div>
+        <div class="press-hed">Fall release 2026 product update</div>
+      </a>
+      <a class="press-link" href="/work/realtor/#ai-creative">
+        <div class="press-outlet">Case study</div>
+        <div class="press-hed">AI creative, and the consumer RealAssist film ↗</div>
+      </a>
+    </aside>
+  </section>
+
+  <section class="cs-section" id="offer">
+    <div class="cs-text">
+      <div class="cs-section-label">Core and premium</div>
+      <h2 class="cs-h2">The workspace, and the premium tier</h2>
+      <p class="cs-p">Consumers come to Realtor.com for homes. Agents and brokers pay for tools that protect the client relationship, present their brand, and help drive their business.</p>
+      <p class="cs-p">The core offer on the public site is the workspace. It is branded to the agent. It is protected: an agent can share listings with a client without sending that client through a lead form to another agent. RealAssist is packaged into that workspace. It sets the client up, reads the activity, and waits for the agent to approve the next step.</p>
+      <p class="cs-p">The premium tier is how an agent presents their brand and drives the business beyond that workspace. On Realtor.com's public catalog, Spotlight Listings is premium placement, with the agent's branding on the listing. Local Expert puts the agent's own brand in front of people already searching the markets they choose. Market Reach carries that brand to Facebook and Instagram. RealPro Select is the public premium program for agents and teams.</p>
+      <p class="cs-p">I positioned and packaged those offers as one commercial story. The workspace protects the relationship. The premium tier presents the brand and helps drive the business. The go-to-market had to make that plain to an agent and to a broker at the same time.</p>
+    </div>
+    <aside class="cs-rail">
+      <div class="press-list-label">Public catalog</div>
+      <a class="press-link" href="https://www.realtor.com/marketing/products/" target="_blank">
+        <div class="press-outlet">Realtor.com PRO</div>
+        <div class="press-hed">Products that present an agent's brand and drive the business</div>
+      </a>
+      <a class="press-link" href="https://www.realtor.com/marketing/resources/select/" target="_blank">
+        <div class="press-outlet">RealPro Select</div>
+        <div class="press-hed">The public premium program for agents and teams</div>
+      </a>
+      <a class="press-link" href="/work/realtor/">
+        <div class="press-outlet">Case study</div>
+        <div class="press-hed">Rebuilding a challenger brand against a 10× outspend ↗</div>
+      </a>
+    </aside>
+  </section>
+
+  <section class="cs-section" id="distribution">
+    <div class="cs-text">
+      <div class="cs-section-label">Distribution</div>
+      <h2 class="cs-h2">Where the agents and brokers already are</h2>
+      <p class="cs-p">A product for agents has to show up where agents already gather. My creative team supported 100+ industry events, including NAR, Inman and Tom Ferry. The hosts ran the events. We supported them with creative.</p>
+      <p class="cs-p"><a href="/work/nar-nxt/">NAR NXT</a> is the week that circuit is in one building. The consumer campaign, in the room with the agents and brokers who buy.</p>
+      <p class="cs-p">The same go-to-market had to work as enablement. The positioning, the website, the campaign and the video are what sales puts in front of an agent or a broker.</p>
+    </div>
+    <aside class="cs-rail">
+      <div class="press-list-label">Related</div>
+      <a class="press-link" href="/work/nar-nxt/">
+        <div class="press-outlet">Case study</div>
+        <div class="press-hed">NAR NXT 2026: ten thousand Realtors, one city ↗</div>
+      </a>
+      <a class="press-link" href="/work/realtor/">
+        <div class="press-outlet">Case study</div>
+        <div class="press-hed">The consumer brand this distribution carried ↗</div>
+      </a>
+    </aside>
+  </section>
+
+</div>
+
+<!-- CASE STUDY NAV -->
+<div class="cs-nav">
+  <a href="/work/realtor/" class="cs-nav-link">← Realtor.com</a>
+  <a href="/work/tesla/" class="cs-nav-link">Tesla · SolarCity →</a>
+</div>
+
+<footer>
+  <span class="footer-name">Neil Golson</span>
+  <span class="footer-copy">© 2026 · neilgolson.com</span>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb-overlay" id="lb" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="lb-stage" id="lb-stage">
+    <button class="lb-close" id="lb-close" type="button" aria-label="Close">Close ✕</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var overlay = document.getElementById('lb');
+  var stage = document.getElementById('lb-stage');
+  var closeBtn = document.getElementById('lb-close');
+
+  function open(type, src, title){
+    var media;
+    if(type === 'youtube'){
+      media = document.createElement('iframe');
+      media.src = src;
+      media.title = title || '';
+      media.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      media.setAttribute('allowfullscreen','');
+    } else {
+      media = document.createElement('video');
+      media.src = src;
+      media.controls = true;
+      media.autoplay = true;
+      media.playsInline = true;
+      media.preload = 'auto';
+    }
+    var prior = stage.querySelector('video,iframe');
+    if(prior) stage.removeChild(prior);
+    stage.appendChild(media);
+    overlay.classList.add('active');
+    overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function close(){
+    var media = stage.querySelector('video,iframe');
+    if(media) stage.removeChild(media);
+    overlay.classList.remove('active');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.reel-tile').forEach(function(tile){
+    tile.addEventListener('click', function(){
+      open(tile.dataset.type, tile.dataset.src, tile.dataset.title);
+    });
+  });
+
+  closeBtn.addEventListener('click', close);
+  overlay.addEventListener('click', function(e){
+    if(e.target === overlay) close();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && overlay.classList.contains('active')) close();
+  });
+})();
+</script>
+
+</body>
+</html>
